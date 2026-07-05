@@ -1,0 +1,48 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#1f2937;
+}
+
+.container{
+    text-align:center;
+    color:white;
+}
+
+.download-icon{
+    font-size:50px;
+    
+}
+
+.progress-bar{
+    width:300px;
+    height:15px;
+    background:#444;
+    border-radius:20px;
+    overflow:hidden;
+    margin:25px auto;
+}
+
+.progress{
+    height:100%;
+    width:0%;
+    background:#00ff88;
+    animation:loading 4s linear infinite;
+}
+
+p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+
+
